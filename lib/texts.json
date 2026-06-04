@@ -93,6 +93,16 @@
       "it-it": "Portfolio",
       "pt-br": "Portfólio"
     },
+    "moreProjects": {
+      "en": "+{count} more projects to explore",
+      "it-it": "+{count} progetti da esplorare",
+      "pt-br": "+{count} projetos para explorar"
+    },
+    "viewAllPortifolio": {
+      "en": "View full portfolio",
+      "it-it": "Vedi portfolio completo",
+      "pt-br": "Ver portfólio completo"
+    },
     "titleCard": {
       "en": "Building projects to make an impact",
       "it-it": "Costruire progetti per avere un impatto",
@@ -112,6 +122,11 @@
       "en": "Solution",
       "it-it": "Soluzione",
       "pt-br": "Solução"
+    },
+    "accessSite": {
+      "en": "Visit the website",
+      "it-it": "Visita il sito",
+      "pt-br": "Acessar o site"
     }
   },
   "PortifolioSmartGabinete": {
@@ -284,6 +299,23 @@
       "pt-br": "App brasileiro de figurinhas para stories do Instagram. 8 mil+ prontas e ferramentas para criar as suas."
     }
   },
+  "PortifolioManylingua": {
+    "title": {
+      "en": "Manylingua",
+      "it-it": "Manylingua",
+      "pt-br": "Manylingua"
+    },
+    "description": {
+      "en": "Language Learning Platform",
+      "it-it": "Piattaforma di apprendimento delle lingue",
+      "pt-br": "Plataforma de aprendizado de idiomas"
+    },
+    "about": {
+      "en": "Fun language learning platform with gamification, quizzes, flashcards, and real-time multiplayer games.",
+      "it-it": "Piattaforma di apprendimento lingue con gamification, quiz, flashcard e giochi multiplayer interattivi online.",
+      "pt-br": "Plataforma de idiomas com gamificação, quizzes, flashcards, exercícios e jogos multiplayer em tempo real."
+    }
+  },
   "expertise": {
     "name": {
       "en": "4 YEARS",
@@ -304,6 +336,21 @@
       "en": "Web design",
       "it-it": "Progettazione web",
       "pt-br": "Design de web"
+    },
+    "mobileDev": {
+      "en": "Dev Mobile",
+      "it-it": "Dev Mobile",
+      "pt-br": "Dev Mobile"
+    },
+    "devOps": {
+      "en": "DevOps",
+      "it-it": "DevOps",
+      "pt-br": "DevOps"
+    },
+    "publisher": {
+      "en": "Publisher",
+      "it-it": "Publisher",
+      "pt-br": "Publisher"
     },
     "developer": {
       "en": "FULL STACK DEVELOPER",
@@ -813,9 +860,9 @@
       "pt-br": "Balaio Criativos – App Mobile"
     },
     "description": {
-      "en": "Balaio Criativos is a Brazilian app for stickers for Instagram stories. With over 8,000 ready-made stickers and an exclusive tab to create your own, it helps content creators and entrepreneurs elevate their social media with professional visuals, without design skills.",
-      "it-it": "Balaio Criativos è una app brasiliana di figurine per le stories di Instagram. Con oltre 8.000 figurine pronte e un'area dedicata per crearne di proprie, aiuta creatori di contenuti e imprenditori a valorizzare i propri social con visual professionali, senza competenze di design.",
-      "pt-br": "Balaio Criativos é um aplicativo brasileiro de figurinhas para stories do Instagram. Com mais de 8 mil figurinhas prontas e aba exclusiva para criar as suas, ajuda criadoras de conteúdo e empreendedoras a elevar as redes sociais com visual profissional, sem conhecimentos em design."
+      "en": "Balaio Criativos is a Brazilian app for stickers for Instagram stories. With over 12,000 ready-made stickers and an exclusive tab to create your own, it helps content creators and entrepreneurs elevate their social media with professional visuals, without design skills.",
+      "it-it": "Balaio Criativos è una app brasiliana di figurine per le stories di Instagram. Con oltre 12.000 figurine pronte e un'area dedicata per crearne di proprie, aiuta creatori di contenuti e imprenditori a valorizzare i propri social con visual professionali, senza competenze di design.",
+      "pt-br": "Balaio Criativos é um aplicativo brasileiro de figurinhas para stories do Instagram. Com mais de 12 mil figurinhas prontas e aba exclusiva para criar as suas, ajuda criadoras de conteúdo e empreendedoras a elevar as redes sociais com visual profissional, sem conhecimentos em design."
     },
     "challenge": {
       "en": "Create a landing page that presents the Balaio Criativos app clearly, explains its value for content creators (creativity, time savings, consistency), showcases plans and subscription options, and converts visitors into app users — with a modern, responsive experience.",
@@ -831,6 +878,33 @@
       "en": "The result is a conversion-focused landing page that clearly communicates what Balaio Criativos is — the first Brazilian app for Instagram story stickers — and how it helps creators save time and improve their content. The site supports subscriptions and directs users to the App Store and Play Store.",
       "it-it": "Il risultato è una landing page orientata alla conversione che comunica chiaramente cos'è Balaio Criativos — la prima app brasiliana di figurine per le stories di Instagram — e come aiuta i creatori a risparmiare tempo e migliorare i contenuti. Il sito supporta gli abbonamenti e indirizza gli utenti all'App Store e al Play Store.",
       "pt-br": "O resultado é uma landing page focada em conversão que comunica de forma clara o que é o Balaio Criativos — o primeiro app brasileiro de figurinhas para stories do Instagram — e como ele ajuda criadoras a ganhar tempo e melhorar o conteúdo. O site apresenta os planos de assinatura e direciona para a App Store e Play Store."
+    }
+  },
+  "manylingua": {
+    "title": {
+      "en": "Manylingua – Language Learning App",
+      "it-it": "Manylingua – App per l'Apprendimento delle Lingue",
+      "pt-br": "Manylingua – Aplicativo de Aprendizado de Idiomas"
+    },
+    "description": {
+      "en": "Manylingua is a language learning platform that combines gamification, personalized study sessions, quizzes, flashcards, spelling exercises, and real-time multiplayer games. Designed to make learning more engaging and interactive, it helps users practice and improve their language skills through challenges, achievements, rankings, and competitive gameplay.",
+      "it-it": "Manylingua è una piattaforma per l'apprendimento delle lingue che combina gamification, sessioni di studio personalizzate, quiz, flashcard, esercizi di ortografia e giochi multiplayer in tempo reale. Progettata per rendere l'apprendimento più coinvolgente e interattivo, aiuta gli utenti a migliorare le proprie competenze linguistiche attraverso sfide, obiettivi, classifiche e competizioni online.",
+      "pt-br": "Manylingua é uma plataforma de aprendizado de idiomas que combina gamificação, sessões de estudo personalizadas, quizzes, flashcards, exercícios de ortografia e jogos multiplayer em tempo real. Desenvolvida para tornar o aprendizado mais envolvente e interativo, ajuda os usuários a praticarem e evoluírem no idioma por meio de desafios, conquistas, rankings e competições online."
+    },
+    "challenge": {
+      "en": "Create a platform capable of making language learning more engaging than traditional methods by combining educational content, gamification, personalized learning paths, and real-time multiplayer experiences in a single application.",
+      "it-it": "Creare una piattaforma capace di rendere l'apprendimento delle lingue più coinvolgente rispetto ai metodi tradizionali, combinando contenuti educativi, gamification, percorsi di apprendimento personalizzati ed esperienze multiplayer in tempo reale in un'unica applicazione.",
+      "pt-br": "Criar uma plataforma capaz de tornar o aprendizado de idiomas mais envolvente do que os métodos tradicionais, combinando conteúdo educacional, gamificação, trilhas personalizadas de aprendizado e experiências multiplayer em tempo real em um único aplicativo."
+    },
+    "whatsdone": {
+      "en": "Developed a complete ecosystem including a mobile application, landing page, administration panel, gamification system, achievements, rankings, quizzes, flashcards, spelling challenges, personalized study sessions, real-time multiplayer games using WebSockets, subscription management, and AdMob monetization integration.",
+      "it-it": "Sviluppato un ecosistema completo comprendente applicazione mobile, landing page, pannello amministrativo, sistema di gamification, obiettivi, classifiche, quiz, flashcard, sfide ortografiche, sessioni di studio personalizzate, giochi multiplayer in tempo reale tramite WebSocket, gestione degli abbonamenti e integrazione della monetizzazione tramite AdMob.",
+      "pt-br": "Desenvolvi um ecossistema completo incluindo aplicativo mobile, landing page, painel administrativo, sistema de gamificação, conquistas, rankings, quizzes, flashcards, desafios de ortografia, sessões inteligentes de estudo, jogos multiplayer em tempo real utilizando WebSocket, gerenciamento de assinaturas e integração de monetização com AdMob."
+    },
+    "solution": {
+      "en": "The result is a modern language learning platform available on the App Store and Google Play, offering an engaging experience through gamification and real-time competition. Users can study independently, track their progress, unlock achievements, and challenge other learners in multiplayer modes while continuously improving their language skills.",
+      "it-it": "Il risultato è una moderna piattaforma per l'apprendimento delle lingue disponibile su App Store e Google Play, che offre un'esperienza coinvolgente grazie alla gamification e alle competizioni in tempo reale. Gli utenti possono studiare in autonomia, monitorare i propri progressi, sbloccare obiettivi e sfidare altri studenti in modalità multiplayer migliorando costantemente le proprie competenze linguistiche.",
+      "pt-br": "O resultado é uma moderna plataforma de aprendizado de idiomas disponível na App Store e Google Play, oferecendo uma experiência envolvente por meio da gamificação e da competição em tempo real. Os usuários podem estudar de forma independente, acompanhar sua evolução, desbloquear conquistas e desafiar outros estudantes em modos multiplayer enquanto aprimoram continuamente suas habilidades linguísticas."
     }
   }
 }

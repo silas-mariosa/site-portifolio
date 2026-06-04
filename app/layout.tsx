@@ -6,6 +6,7 @@ import Header from "@/components/header";
 import Whatsapp from "@/components/whatsapp";
 import { GoogleTagManager } from "@next/third-parties/google";
 import { Toaster } from "@/components/ui/toaster";
+import ScrollToTop from "@/components/animations/scroll-to-top";
 
 
 export const metadata: Metadata = {
@@ -37,6 +38,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="scroll-smooth">
         <LanguageProvider>
+          <ScrollToTop />
           <Header />
           {children}
           <Whatsapp />

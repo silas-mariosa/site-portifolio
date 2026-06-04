@@ -158,5 +158,21 @@
       "PortifolioBalaiocriativos",
       "about"
     ]
+  },
+  {
+    "id": 11,
+    "title": [
+      "PortifolioManylingua",
+      "title"
+    ],
+    "description": [
+      "PortifolioManylingua",
+      "description"
+    ],
+    "image": "/manylinguaMobile.png",
+    "abount": [
+      "PortifolioManylingua",
+      "about"
+    ]
   }
 ]

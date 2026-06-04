@@ -14,6 +14,8 @@ import { formatarNumeroCelular } from "@/hooks/formater";
 import SendEmail from "@/hooks/sendEmail";
 import { Loader2 } from "lucide-react";
 import { useTranslations } from "@/hooks/useTranslations";
+import ScrollReveal from "@/components/animations/scroll-reveal";
+import { fadeLeft, fadeRight } from "@/lib/animations";
 
 type FormFieldType = {
 	id: "name" | "nameEmpresa" | "email" | "telefone" | "checkBox" | "description" | "term";
@@ -119,13 +121,14 @@ export default function Contato() {
 	}
 	return (
 		<section id='contato' className="flex flex-col sm:flex-row justify-center items-start gap-10 p-10">
-			<div className="text-white max-w-xs">
+			<ScrollReveal variants={fadeLeft} className="text-white max-w-xs">
 				<h2 className="text-[36px] font-bold mb-5 leading-10">{t('contact', 'ContatoTitle')}</h2>
 				<p className="text-md font-medium leading-5">
 					{t('contact', 'ContatoAbout')}
 				</p>
-			</div>
-			<Card className="p-5 bg-[#151922]">
+			</ScrollReveal>
+			<ScrollReveal variants={fadeRight} delay={0.15}>
+				<Card className="p-5 bg-[#151922]">
 				<Form {...form}>
 					<form onSubmit={form.handleSubmit(onSubmit)} className="flex flex-col gap-4">
 						{formField.map(({ id, type, label, placeholder }) => (
@@ -208,6 +211,7 @@ export default function Contato() {
 					</form>
 				</Form>
 			</Card>
+			</ScrollReveal>
 		</section>
 	);
 }
