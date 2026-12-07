@@ -9,19 +9,22 @@ import { Toaster } from "@/components/ui/toaster";
 import ScrollToTop from "@/components/animations/scroll-to-top";
 
 
+const title = "Mariosa Tech | Desenvolvimento de aplicativos e sistemas sob medida";
+const description = "Desenvolvemos aplicativos para iOS e Android, sistemas web sob medida e sites para empresas. Conheça nossos projetos e solicite um orçamento.";
+
 export const metadata: Metadata = {
-  title: "Mariosa Tech - Fulll Stack Developer",
-  description: "Developing solutions for your business",
+  metadataBase: new URL("https://www.mariosatech.com.br"),
+  title,
+  description,
   openGraph: {
-    title: "Mariosa Tech - Full Stack Developer",
-    description: "Developing solutions for your business",
-    url: "https://www.mariosatech.com.br", // Adicione a URL do seu site
+    title,
+    description,
+    url: "https://www.mariosatech.com.br/",
+    locale: "pt_BR",
     images: [
       {
-        url: "https://www.mariosatech.com.br/_next/image?url=%2FMariosaLogoHorizontal.png&w=1920&q=75", // Caminho da sua logo
-        width: 200,
-        height: 80,
-        alt: "Mariosa Tech Logo",
+        url: "/MariosaLogoHorizontal.png",
+        alt: "Logo da Mariosa Tech",
       },
     ],
     siteName: "Mariosa Tech",
@@ -35,7 +38,7 @@ export default function RootLayout({
 }>) {
 
   return (
-    <html lang="en">
+    <html lang="pt-BR">
       <body className="scroll-smooth">
         <LanguageProvider>
           <ScrollToTop />

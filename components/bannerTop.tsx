@@ -1,5 +1,6 @@
 'use client'
 
+import Link from "next/link";
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "@/hooks/useTranslations";
 import { fadeUp, defaultTransition } from "@/lib/animations";
@@ -43,6 +44,23 @@ export default function BannerTop() {
 				>
 					{t('headerTitle', 'title')}
 				</motion.h1>
+				<motion.p
+					variants={fadeUp}
+					transition={defaultTransition}
+					className="max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg"
+				>
+					{t('headerTitle', 'subtitle')}
+				</motion.p>
+				<motion.div variants={fadeUp} transition={defaultTransition} className="my-4 flex flex-wrap items-center gap-4">
+					<a href="#contato" className="inline-flex min-h-11 items-center rounded-xl bg-[#a9c5ff] px-5 py-2 font-semibold text-[#111827] hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
+						{t('headerTitle', 'quote')}
+					</a>
+					<div className="flex flex-wrap gap-x-3 gap-y-1 text-sm text-slate-200">
+						<span>{t('headerTitle', 'examples')}</span>
+						<Link href="/portifolio/10" className="underline underline-offset-4 hover:text-white">Balaio Criativos</Link>
+						<Link href="/portifolio/1" className="underline underline-offset-4 hover:text-white">Smart Gabinete</Link>
+					</div>
+				</motion.div>
 				<motion.div
 					variants={fadeUp}
 					transition={defaultTransition}
