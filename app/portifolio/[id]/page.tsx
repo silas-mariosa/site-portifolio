@@ -95,6 +95,12 @@ export default function Portifolio() {
 			image2: '/manylinguaPack.png',
 			link: 'https://www.manylingua.com'
 		},
+		{
+			id: 12,
+			image: '/starbloom-valley.webp',
+			translate: 'starbloomValley',
+			link: 'https://www.starbloomvalley.net/'
+		},
 	]
 
 	const filteredPortifolio = portifolioData.filter((portifolio) => portifolio.id === Number(id))
@@ -191,13 +197,15 @@ export default function Portifolio() {
 							</StaggerItem>
 						</StaggerContainer>
 					</div>
-					<ScrollReveal variants={scaleIn} className="my-[5%] flex w-full justify-center px-4 sm:px-6">
-						<div className="flex w-full max-w-5xl justify-center rounded-xl bg-gradient-to-l from-[#8c52ff] to-[#5ce1e6] px-4 py-8 sm:px-8 lg:py-20">
-							<div className="relative aspect-[2/1] w-full min-w-0 max-w-[500px]">
-								<Image src={portifolio.image2} alt={t(`${portifolio.translate}`, 'title')} fill sizes="(max-width: 640px) 90vw, 500px" className="object-contain"></Image>
+					{portifolio.image2 && (
+						<ScrollReveal variants={scaleIn} className="my-[5%] flex w-full justify-center px-4 sm:px-6">
+							<div className="flex w-full max-w-5xl justify-center rounded-xl bg-gradient-to-l from-[#8c52ff] to-[#5ce1e6] px-4 py-8 sm:px-8 lg:py-20">
+								<div className="relative aspect-[2/1] w-full min-w-0 max-w-[500px]">
+									<Image src={portifolio.image2} alt={t(`${portifolio.translate}`, 'title')} fill sizes="(max-width: 640px) 90vw, 500px" className="object-contain"></Image>
+								</div>
 							</div>
-						</div>
-					</ScrollReveal>
+						</ScrollReveal>
+					)}
 					<ScrollReveal className="my-[5%] flex w-full max-w-5xl min-w-0 flex-col items-start justify-center gap-6 px-4 py-8 sm:flex-row sm:gap-10 sm:px-6">
 						<div className="text-white max-w-xs">
 							<h3 className="text-[36px] font-bold mb-5 leading-10">{t(`contact`, 'goDevelopYourProject')}</h3>
