@@ -1,6 +1,6 @@
 'use client'
 
-import { createContext, useContext, useState, ReactNode } from 'react';
+import { createContext, useContext, useEffect, useState, ReactNode } from 'react';
 
 // Tipos para o contexto
 interface LanguageContextProps {
@@ -13,7 +13,11 @@ const LanguageContext = createContext<LanguageContextProps | undefined>(undefine
 
 // Provedor de idioma
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
-    const [language, setLanguage] = useState<string>('en'); // Idioma padrão: inglês
+    const [language, setLanguage] = useState<string>('pt-br');
+
+    useEffect(() => {
+        document.documentElement.lang = language === 'it-it' ? 'it-IT' : language === 'en' ? 'en' : 'pt-BR';
+    }, [language]);
 
     return (
         <LanguageContext.Provider value={{ language, setLanguage }}>

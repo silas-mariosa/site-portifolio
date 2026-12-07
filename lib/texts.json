@@ -1,9 +1,24 @@
 {
   "headerTitle": {
     "title": {
-      "en": "Hi, I'm Silas, Software Engineer and founder of Mariosa Tech, a company specialized in developing innovative digital solutions for companies and businesses.",
-      "it-it": "Ciao, sono Silas, ingegnere informatico e fondatore di Mariosa Tech, azienda specializzata nello sviluppo di soluzioni digitali innovative per aziende e imprese.",
-      "pt-br": "Olá, sou Silas, Engenheiro de Software e fundador da Mariosa Tech, uma empresa especializada no desenvolvimento de soluções digitais inovadoras para empresas e negócios"
+      "en": "App development and custom software for businesses",
+      "it-it": "Sviluppo di app e software su misura per le aziende",
+      "pt-br": "Desenvolvimento de aplicativos e sistemas sob medida"
+    },
+    "subtitle": {
+      "en": "We build iOS and Android apps, web systems and business websites. From the first prototype to launch and ongoing maintenance.",
+      "it-it": "Realizziamo app per iOS e Android, sistemi web e siti per aziende. Seguiamo il progetto dal primo prototipo al lancio e alla manutenzione.",
+      "pt-br": "Criamos aplicativos para iOS e Android, sistemas web e sites para empresas. Acompanhamos seu projeto do primeiro protótipo ao lançamento e à manutenção."
+    },
+    "quote": {
+      "en": "Request a quote",
+      "it-it": "Richiedi un preventivo",
+      "pt-br": "Solicitar orçamento"
+    },
+    "examples": {
+      "en": "See our work:",
+      "it-it": "Scopri i nostri progetti:",
+      "pt-br": "Conheça nossos projetos:"
     }
   },
   "ChannelComponent": {
