@@ -120,15 +120,15 @@ export default function Contato() {
 		}
 	}
 	return (
-		<section id='contato' className="flex flex-col sm:flex-row justify-center items-start gap-10 p-10">
-			<ScrollReveal variants={fadeLeft} className="text-white max-w-xs">
-				<h2 className="text-[36px] font-bold mb-5 leading-10">{t('contact', 'ContatoTitle')}</h2>
+		<section id='contato' className="mx-auto grid w-full max-w-5xl min-w-0 grid-cols-1 gap-6 overflow-x-clip px-4 py-10 sm:px-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] md:gap-10">
+			<ScrollReveal variants={fadeLeft} className="min-w-0 max-w-xs text-white">
+				<h2 className="mb-5 text-3xl font-bold leading-tight sm:text-4xl">{t('contact', 'ContatoTitle')}</h2>
 				<p className="text-md font-medium leading-5">
 					{t('contact', 'ContatoAbout')}
 				</p>
 			</ScrollReveal>
-			<ScrollReveal variants={fadeRight} delay={0.15}>
-				<Card className="p-5 bg-[#151922]">
+			<ScrollReveal variants={fadeRight} delay={0.15} className="w-full min-w-0">
+				<Card className="w-full min-w-0 bg-[#151922] p-4 sm:p-5">
 				<Form {...form}>
 					<form onSubmit={form.handleSubmit(onSubmit)} className="flex flex-col gap-4">
 						{formField.map(({ id, type, label, placeholder }) => (
@@ -141,13 +141,13 @@ export default function Contato() {
 										{type === "checkbox" ? null : <FormLabel className="text-white font-semibold">{label}</FormLabel>}
 										<FormControl>
 											{type === "checkbox" ? (
-												<div className="flex items-center space-x-2">
+												<div className="flex items-start gap-2">
 													<Checkbox
 														disabled={isLoading}
-														className="border-[#5271ff]"
+														className="mt-0.5 shrink-0 border-[#5271ff]"
 														onCheckedChange={field.onChange}
 													/>
-													<div className="space-y-1 leading-none">
+													<div className="min-w-0 break-words leading-snug">
 														<FormLabel className="text-white font-semibold">{label}</FormLabel>
 													</div>
 												</div>
@@ -190,7 +190,7 @@ export default function Contato() {
 								)}
 							/>
 						))}
-						<div className="flex justify-center items-center mx-12">
+						<div className="flex w-full items-center justify-center sm:px-6">
 							<Button
 								className="bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:bg-gradient-to-tr hover:from-[#8c52ff] hover:to-[#5ce1e6] text-white font-semibold w-full"
 								type="submit"

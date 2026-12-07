@@ -4,7 +4,7 @@ import Contato from "@/components/contato"
 
 export default function ContatoPage() {
     return (
-        <div className="flex flex-col justify-center items-center h-screen">
+        <div className="flex min-h-[70dvh] w-full flex-col items-center justify-center">
             <Contato />
         </div >
 

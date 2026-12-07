@@ -104,7 +104,7 @@ export default function Portifolio() {
 			<div className="flex flex-col justify-center items-center">
 				<h1 className="font-bold text-[28px] md:text-[36px] xl:text-[48px]">{t(`Portifolio`, 'notFound')}</h1>
 				<Button
-					className="bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:bg-gradient-to-tr hover:from-[#8c52ff] hover:to-[#5ce1e6] text-white font-semibold w-full"
+					className="bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:bg-gradient-to-tr hover:from-[#8c52ff] hover:to-[#5ce1e6] h-auto min-h-11 w-full whitespace-normal text-center font-semibold text-white"
 					onClick={() => { push('/portifolio') }}
 				>
 					{t(`Portifolio`, 'backToPortifolio')}
@@ -122,9 +122,9 @@ export default function Portifolio() {
 	return (
 		<>
 			{filteredPortifolio.map((portifolio) => (
-				<section key={portifolio.id} className="flex flex-col justify-center items-center text-[#d9d9d9]">
-					<ScrollReveal className="flex flex-col justify-center items-center gap-6 my-14">
-						<h1 className="font-bold text-[28px] md:text-[36px] xl:text-[48px] text-center">{t(`${portifolio.translate}`, 'title')}</h1>
+				<section key={portifolio.id} className="flex w-full min-w-0 flex-col items-center justify-center text-[#d9d9d9]">
+					<ScrollReveal className="my-14 flex w-full min-w-0 flex-col items-center justify-center gap-6 px-4">
+						<h1 className="font-bold text-[28px] md:text-[36px] xl:text-[48px] break-words text-center">{t(`${portifolio.translate}`, 'title')}</h1>
 						<motion.div
 							whileHover={prefersReducedMotion ? undefined : { scale: 1.03 }}
 							whileTap={prefersReducedMotion ? undefined : { scale: 0.98 }}
@@ -142,7 +142,7 @@ export default function Portifolio() {
 						>
 							<Button
 								asChild
-								className="group bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:from-[#5271ff] hover:to-[#5271ff] text-white font-semibold px-8 sm:px-12 py-6 text-base sm:text-lg rounded-xl shadow-[0_4px_24px_rgba(82,113,255,0.4)]"
+								className="group bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:from-[#5271ff] hover:to-[#5271ff] h-auto min-h-11 max-w-full whitespace-normal px-4 py-3 text-base font-semibold text-white sm:px-12 sm:text-lg rounded-xl shadow-[0_4px_24px_rgba(82,113,255,0.4)]"
 							>
 								<a href={portifolio.link} target="_blank" rel="noopener noreferrer">
 									{t('Portifolio', 'accessSite')}
@@ -151,16 +151,16 @@ export default function Portifolio() {
 							</Button>
 						</motion.div>
 					</ScrollReveal>
-					<div className="flex flex-col gap-10 justify-center items-center bg-[#151922] px-[5%] md:px-[10%] xl:px-[20%] pb-16">
-						<ScrollReveal className="flex flex-col lg:flex-row gap-20 justify-center items-center py-16">
-							<div className="relative w-[225px] h-[150px] sm:w-[320px] sm:h-[216px] md:w-[320px] md:h-[224px]">
-								<Image src={portifolio.image} alt="Notebook" fill className="object-cover"></Image>
+					<div className="flex w-full min-w-0 flex-col items-center justify-center gap-8 bg-[#151922] px-4 pb-12 sm:px-6 lg:gap-10">
+						<ScrollReveal className="flex w-full max-w-5xl min-w-0 flex-col items-center justify-center gap-6 py-10 lg:flex-row lg:gap-12 lg:py-16">
+							<div className="relative aspect-[3/2] w-full min-w-0 max-w-[320px]">
+								<Image src={portifolio.image} alt={t(`${portifolio.translate}`, 'title')} fill sizes="(max-width: 640px) 90vw, 500px" className="object-contain"></Image>
 							</div>
 							<p className="text-lg max-w-md lg:max-w-xs">{t(`${portifolio.translate}`, 'description')}</p>
 						</ScrollReveal>
-						<StaggerContainer className="grid grid-row-1 lg:grid-cols-3 gap-5 justify-center items-stretch w-full">
-							<StaggerItem className="col-span-1 flex flex-col justify-between h-full">
-								<div className="flex flex-col gap-5 justify-center items-center border-2 border-[#8c52ff] rounded-xl p-8 mb-5 h-full">
+						<StaggerContainer className="grid w-full max-w-5xl min-w-0 grid-cols-1 items-stretch gap-5 lg:grid-cols-3">
+							<StaggerItem className="col-span-1 flex h-full min-w-0 flex-col justify-between">
+								<div className="flex flex-col gap-5 justify-center items-center border-2 border-[#8c52ff] mb-5 h-full break-words rounded-xl p-4 sm:p-8">
 									<h2 className="text-[32px] text-white font-bold">{t(`Portifolio`, 'challenge')}</h2>
 									<p>
 										{t(`${portifolio.translate}`, 'challenge')}
@@ -168,8 +168,8 @@ export default function Portifolio() {
 								</div>
 								<div className="bg-gradient-to-br from-[#8c52ff] to-[#5ce1e6] rounded-xl p-5"></div>
 							</StaggerItem>
-							<StaggerItem className="relative col-span-1 lg:col-span-2 border-2 border-[#5ce1e6] rounded-md p-5 flex flex-col h-full">
-								<div className="flex flex-col gap-5 justify-center items-start h-full px-5">
+							<StaggerItem className="relative col-span-1 flex h-full min-w-0 flex-col break-words rounded-md border-2 border-[#5ce1e6] p-4 sm:p-5 lg:col-span-2">
+								<div className="flex flex-col gap-5 justify-center items-start h-full sm:px-5">
 									<h3 className="text-[32px] text-white font-bold">{t(`Portifolio`, 'whatsdone')}</h3>
 									<div>
 										{t(`${portifolio.translate}`, 'whatsdone')}
@@ -177,35 +177,35 @@ export default function Portifolio() {
 								</div>
 							</StaggerItem>
 						</StaggerContainer>
-						<StaggerContainer className="grid grid-row-1 lg:grid-cols-3 gap-5 justify-center items-stretch w-full">
-							<StaggerItem className="relative col-span-1 lg:col-span-2 border-2 border-[#5ce1e6] rounded-md p-5 flex flex-col h-full order-2 lg:order-1">
-								<div className="flex flex-col gap-5 justify-center items-start h-full py-10 px-5">
+						<StaggerContainer className="grid w-full max-w-5xl min-w-0 grid-cols-1 items-stretch gap-5 lg:grid-cols-3">
+							<StaggerItem className="relative col-span-1 flex h-full min-w-0 flex-col break-words rounded-md border-2 border-[#5ce1e6] p-4 sm:p-5 lg:col-span-2 order-2 lg:order-1">
+								<div className="flex flex-col gap-5 justify-center items-start h-full py-6 sm:px-5 sm:py-10">
 									<h3 className="text-[32px] text-white font-bold">{t(`Portifolio`, 'solution')}</h3>
 									<div>
 										{t(`${portifolio.translate}`, 'solution')}
 									</div>
 								</div>
 							</StaggerItem>
-							<StaggerItem className="col-span-1 flex flex-col justify-between h-full order-1 lg:order-2">
+							<StaggerItem className="col-span-1 flex h-full min-w-0 flex-col justify-between order-1 lg:order-2">
 								<div className="bg-gradient-to-l from-[#8c52ff] to-[#5ce1e6] rounded-xl h-full p-5"></div>
 							</StaggerItem>
 						</StaggerContainer>
 					</div>
-					<ScrollReveal variants={scaleIn} className="flex justify-center my-[5%] w-full">
-						<div className="flex justify-center px-[5%] sm:px-[10%] lg:px-[20%] py-20 bg-gradient-to-l from-[#8c52ff] to-[#5ce1e6]  rounded-xl">
-							<div className="relative w-[320px] h-[150px] sm:w-[350px] sm:h-[200px] md:w-[500px] md:h-[250px]">
-								<Image src={portifolio.image2} alt="Notebook" fill className="object-cover"></Image>
+					<ScrollReveal variants={scaleIn} className="my-[5%] flex w-full justify-center px-4 sm:px-6">
+						<div className="flex w-full max-w-5xl justify-center rounded-xl bg-gradient-to-l from-[#8c52ff] to-[#5ce1e6] px-4 py-8 sm:px-8 lg:py-20">
+							<div className="relative aspect-[2/1] w-full min-w-0 max-w-[500px]">
+								<Image src={portifolio.image2} alt={t(`${portifolio.translate}`, 'title')} fill sizes="(max-width: 640px) 90vw, 500px" className="object-contain"></Image>
 							</div>
 						</div>
 					</ScrollReveal>
-					<ScrollReveal className="flex my-[5%] w-full flex-col sm:flex-row justify-center items-start gap-10 p-10">
+					<ScrollReveal className="my-[5%] flex w-full max-w-5xl min-w-0 flex-col items-start justify-center gap-6 px-4 py-8 sm:flex-row sm:gap-10 sm:px-6">
 						<div className="text-white max-w-xs">
 							<h3 className="text-[36px] font-bold mb-5 leading-10">{t(`contact`, 'goDevelopYourProject')}</h3>
 						</div>
 						<div className="flex flex-col gap-5 max-w-xs">
 							<p>{t(`contact`, 'ContatoAbout')}</p>
 							<Button
-								className="bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:bg-gradient-to-tr hover:from-[#8c52ff] hover:to-[#5ce1e6] text-white font-semibold w-full"
+								className="bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:bg-gradient-to-tr hover:from-[#8c52ff] hover:to-[#5ce1e6] h-auto min-h-11 w-full whitespace-normal text-center font-semibold text-white"
 								onClick={() => { push('/contato') }}
 							>
 								{t(`contact`, 'sendSolicitation')}

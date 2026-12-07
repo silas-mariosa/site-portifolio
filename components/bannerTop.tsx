@@ -64,7 +64,7 @@ export default function BannerTop() {
 				<motion.div
 					variants={fadeUp}
 					transition={defaultTransition}
-					className="flex flex-row justify-center md:justify-start items-center gap-4 text-white"
+					className="flex flex-row flex-wrap items-center justify-center gap-3 text-white md:justify-start"
 				>
 					{
 						social.map((item) => (

@@ -31,10 +31,10 @@ export default function Portifolios({ data, isHome }: { data: PortifolioProps[],
 	const remainingProjects = data.length - portifolioData.length
 
 	return (
-		<section id='portifolios' className="flex flex-col gap-4 mx-[5%] sm:mx-[25%] text-white mb-[5%]">
+		<section id='portifolios' className="mx-auto mb-[5%] flex w-full max-w-5xl min-w-0 flex-col gap-4 px-4 text-white sm:px-6">
 			{!isHome ? null :
 				<ScrollReveal className="flex justify-center items-center mb-4">
-					<h2 className="text-center text-2x1 sm:text-[48px] max-w-md font-bold leading-tight">{t('Portifolio', 'titleCard')}</h2>
+					<h2 className="text-center text-2xl sm:text-[48px] max-w-md font-bold leading-tight">{t('Portifolio', 'titleCard')}</h2>
 				</ScrollReveal>
 			}
 			<StaggerContainer className="flex flex-col gap-8">
@@ -44,15 +44,15 @@ export default function Portifolios({ data, isHome }: { data: PortifolioProps[],
 							whileHover={prefersReducedMotion ? undefined : { y: -4 }}
 							transition={{ duration: 0.25 }}
 						>
-							<Card className="flex flex-col xl:flex-row justify-between items-center bg-[#151922] border-[#151922] p-6 xl:pl-0 xl:pb-0 sm:pt-6 sm:pr-6 gap-6 transition-shadow duration-300 hover:shadow-[0_8px_40px_rgba(82,113,255,0.15)]">
-								<div className="px-8 pb-4 bg-gradient-to-r from-[#cdffd8] to-[#94b9ff] rounded-xl">
-									<div className="relative w-[225px] h-[150px] sm:w-[280px] sm:h-[196px] md:w-[320px] md:h-[224px]">
-										<Image src={portifolio.image} alt="Notebook" fill className="-mt-6 object-cover"></Image>
+							<Card className="flex w-full min-w-0 flex-col items-center justify-between lg:flex-row bg-[#151922] border-[#151922] p-4 sm:p-6 lg:items-stretch gap-6 transition-shadow duration-300 hover:shadow-[0_8px_40px_rgba(82,113,255,0.15)]">
+								<div className="w-full min-w-0 max-w-sm rounded-xl bg-gradient-to-r from-[#cdffd8] to-[#94b9ff] p-3 sm:p-4 lg:flex-1">
+									<div className="relative aspect-[3/2] w-full">
+										<Image src={portifolio.image} alt={t(portifolio.title[0], portifolio.title[1])} fill sizes="(max-width: 640px) 80vw, 384px" className="object-contain"></Image>
 									</div>
 								</div>
-								<div className="flex flex-col gap-2  text-white max-w-xl">
+								<div className="flex w-full min-w-0 max-w-xl flex-col gap-2 break-words text-white lg:flex-1">
 									<div className="justify-center sm:justify-start items-center sm:items-start">
-										<h3 className="text-5xl font-semibold">{t(portifolio.title[0], portifolio.title[1])}</h3>
+										<h3 className="text-3xl font-semibold sm:text-4xl lg:text-5xl">{t(portifolio.title[0], portifolio.title[1])}</h3>
 										<p className="font-semibold text-[#5271ff] text-lg">{t(portifolio.description[0], portifolio.description[1])}</p>
 										<p className="text-sm">{t(portifolio.abount[0], portifolio.abount[1])}</p>
 									</div>
@@ -90,7 +90,7 @@ export default function Portifolios({ data, isHome }: { data: PortifolioProps[],
 						>
 							<Button
 								onClick={() => { push('/portifolio') }}
-								className="group bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:from-[#5271ff] hover:to-[#5271ff] text-white font-semibold px-8 sm:px-12 py-6 text-lg sm:text-xl rounded-xl shadow-[0_4px_24px_rgba(82,113,255,0.4)]"
+								className="group bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:from-[#5271ff] hover:to-[#5271ff] h-auto min-h-11 max-w-full whitespace-normal px-4 py-3 text-base font-semibold text-white sm:px-8 sm:text-xl rounded-xl shadow-[0_4px_24px_rgba(82,113,255,0.4)]"
 							>
 								{t('Portifolio', 'viewAllPortifolio')}
 								<ChevronRight className="ml-2 w-5 h-5 sm:w-6 sm:h-6 transition-transform group-hover:translate-x-1" />
