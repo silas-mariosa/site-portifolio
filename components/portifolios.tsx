@@ -27,7 +27,7 @@ export default function Portifolios({ data, isHome }: { data: PortifolioProps[],
 		return null
 	}
 
-	const portifolioData = isHome ? data.filter((_, i) => [0, 10, 9].includes(i)) : data as PortifolioProps[]
+	const portifolioData = isHome ? data.filter(({ id }) => [12, 1, 10, 11].includes(id)) : data as PortifolioProps[]
 	const remainingProjects = data.length - portifolioData.length
 
 	return (
