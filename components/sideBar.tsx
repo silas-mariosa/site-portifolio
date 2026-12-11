@@ -57,7 +57,7 @@ export default function AppSidebar() {
 					<div className="flex flex-col items-center gap-6">
 						<SheetClose>
 							<div onClick={() => { push('/') }} className="relative w-[50px] h-[50px] cursor-pointer">
-								<Image src={'/logoMariosaTech.png'} alt="Logo Mariosa Tech" fill className="object-cover"></Image>
+								<Image src="/brand/mariosa-icon-v2.png" alt="Logo Mariosa Tech" fill sizes="50px" className="object-contain"></Image>
 							</div>
 						</SheetClose>
 						<SheetClose>

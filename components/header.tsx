@@ -35,7 +35,7 @@ export default function Header() {
                     whileTap={prefersReducedMotion ? undefined : { scale: 0.98 }}
                     transition={{ duration: 0.2 }}
                 >
-                    <Image src={'/MariosaLogoHorizontal.png'} alt="Logo Mariosa Tech" fill className="object-cover"></Image>
+                    <Image src="/brand/mariosa-horizontal-v2.webp" alt="Logo Mariosa Tech" fill sizes="(max-width: 639px) 200px, 250px" className="object-contain"></Image>
                 </motion.div>
             </motion.header>
         </>
