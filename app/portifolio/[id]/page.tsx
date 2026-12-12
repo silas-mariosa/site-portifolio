@@ -99,7 +99,8 @@ export default function Portifolio() {
 			id: 12,
 			image: '/starbloom-valley.webp',
 			translate: 'starbloomValley',
-			link: 'https://www.starbloomvalley.net/'
+			link: 'https://www.starbloomvalley.net/',
+			appStoreLink: 'https://apps.apple.com/br/app/starbloom-valley/id6844331510'
 		},
 	]
 
@@ -131,31 +132,44 @@ export default function Portifolio() {
 				<section key={portifolio.id} className="flex w-full min-w-0 flex-col items-center justify-center text-[#d9d9d9]">
 					<ScrollReveal className="my-14 flex w-full min-w-0 flex-col items-center justify-center gap-6 px-4">
 						<h1 className="font-bold text-[28px] md:text-[36px] xl:text-[48px] break-words text-center">{t(`${portifolio.translate}`, 'title')}</h1>
-						<motion.div
-							whileHover={prefersReducedMotion ? undefined : { scale: 1.03 }}
-							whileTap={prefersReducedMotion ? undefined : { scale: 0.98 }}
-							animate={prefersReducedMotion ? undefined : {
-								boxShadow: [
-									'0 0 20px rgba(82, 113, 255, 0.3)',
-									'0 0 40px rgba(140, 82, 255, 0.5)',
-									'0 0 20px rgba(82, 113, 255, 0.3)',
-								],
-							}}
-							transition={prefersReducedMotion ? undefined : {
-								boxShadow: { duration: 2.5, repeat: Infinity, ease: 'easeInOut' },
-							}}
-							style={{ borderRadius: '0.75rem' }}
-						>
-							<Button
-								asChild
-								className="group bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:from-[#5271ff] hover:to-[#5271ff] h-auto min-h-11 max-w-full whitespace-normal px-4 py-3 text-base font-semibold text-white sm:px-12 sm:text-lg rounded-xl shadow-[0_4px_24px_rgba(82,113,255,0.4)]"
+						<div className="flex w-full flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap">
+							<motion.div
+								whileHover={prefersReducedMotion ? undefined : { scale: 1.03 }}
+								whileTap={prefersReducedMotion ? undefined : { scale: 0.98 }}
+								animate={prefersReducedMotion ? undefined : {
+									boxShadow: [
+										'0 0 20px rgba(82, 113, 255, 0.3)',
+										'0 0 40px rgba(140, 82, 255, 0.5)',
+										'0 0 20px rgba(82, 113, 255, 0.3)',
+									],
+								}}
+								transition={prefersReducedMotion ? undefined : {
+									boxShadow: { duration: 2.5, repeat: Infinity, ease: 'easeInOut' },
+								}}
+								style={{ borderRadius: '0.75rem' }}
 							>
-								<a href={portifolio.link} target="_blank" rel="noopener noreferrer">
-									{t('Portifolio', 'accessSite')}
-									<ExternalLink className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-								</a>
-							</Button>
-						</motion.div>
+								<Button
+									asChild
+									className="group bg-gradient-to-r from-[#8c52ff] to-[#5ce1e6] hover:from-[#5271ff] hover:to-[#5271ff] h-auto min-h-11 max-w-full whitespace-normal px-4 py-3 text-base font-semibold text-white sm:px-12 sm:text-lg rounded-xl shadow-[0_4px_24px_rgba(82,113,255,0.4)]"
+								>
+									<a href={portifolio.link} target="_blank" rel="noopener noreferrer">
+										{t('Portifolio', 'accessSite')}
+										<ExternalLink className="ml-2 w-5 h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+									</a>
+								</Button>
+							</motion.div>
+							{portifolio.appStoreLink && (
+								<Button
+									asChild
+									className="group h-auto min-h-11 max-w-full whitespace-normal rounded-xl border border-[#5ce1e6] bg-[#151922] px-4 py-3 text-base font-semibold text-white hover:bg-[#253044] sm:px-8 sm:text-lg"
+								>
+									<a href={portifolio.appStoreLink} target="_blank" rel="noopener noreferrer">
+										{t('starbloomValley', 'appStore')}
+										<ExternalLink className="ml-2 h-5 w-5 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+									</a>
+								</Button>
+							)}
+						</div>
 					</ScrollReveal>
 					<div className="flex w-full min-w-0 flex-col items-center justify-center gap-8 bg-[#151922] px-4 pb-12 sm:px-6 lg:gap-10">
 						<ScrollReveal className="flex w-full max-w-5xl min-w-0 flex-col items-center justify-center gap-6 py-10 lg:flex-row lg:gap-12 lg:py-16">

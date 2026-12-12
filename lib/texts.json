@@ -321,14 +321,14 @@
       "pt-br": "Starbloom Valley"
     },
     "description": {
-      "en": "Cozy farming game for Android",
-      "it-it": "Gioco di fattoria rilassante per Android",
-      "pt-br": "Jogo de fazenda aconchegante para Android"
+      "en": "Cozy farming game available on the App Store",
+      "it-it": "Gioco di fattoria rilassante disponibile sull’App Store",
+      "pt-br": "Jogo de fazenda aconchegante disponível na App Store"
     },
     "about": {
-      "en": "A pixel-art farming game built with Godot. Grow crops, explore the valley and play at your own pace. Now in closed testing on Google Play.",
-      "it-it": "Un gioco di fattoria in pixel art sviluppato con Godot. Coltiva, esplora la valle e gioca al tuo ritmo. Ora in test chiuso su Google Play.",
-      "pt-br": "Jogo de fazenda em pixel art desenvolvido no Godot. Plante, explore o vale e jogue no seu ritmo. Em teste fechado no Google Play."
+      "en": "A pixel-art farming game built with Godot. Grow crops, explore the valley and play at your own pace. Available on the App Store for iPhone and iPad; Android is in closed Alpha testing on Google Play.",
+      "it-it": "Un gioco di fattoria in pixel art sviluppato con Godot. Coltiva, esplora la valle e gioca al tuo ritmo. Disponibile sull’App Store per iPhone e iPad; su Android è in fase di test Alpha chiuso su Google Play.",
+      "pt-br": "Jogo de fazenda em pixel art desenvolvido no Godot. Plante, explore o vale e jogue no seu ritmo. Disponível na App Store para iPhone e iPad; no Android, está em teste fechado Alpha no Google Play."
     }
   },
   "starbloomValley": {
@@ -338,9 +338,9 @@
       "pt-br": "Starbloom Valley"
     },
     "description": {
-      "en": "Starbloom Valley is an original Mariosa Tech game for Android. Grow crops, explore a pixel-art valley and play at your own pace.",
-      "it-it": "Starbloom Valley è un gioco originale di Mariosa Tech per Android. Coltiva, esplora una valle in pixel art e gioca al tuo ritmo.",
-      "pt-br": "Starbloom Valley é um jogo original da Mariosa Tech para Android. Plante, explore um vale em pixel art e jogue no seu ritmo."
+      "en": "Starbloom Valley is an original Mariosa Tech pixel-art farming game, now available on the App Store for iPhone and iPad. Grow crops, explore the valley and play at your own pace.",
+      "it-it": "Starbloom Valley è un gioco di fattoria in pixel art originale di Mariosa Tech, ora disponibile sull’App Store per iPhone e iPad. Coltiva, esplora la valle e gioca al tuo ritmo.",
+      "pt-br": "Starbloom Valley é um jogo de fazenda em pixel art original da Mariosa Tech, agora disponível na App Store para iPhone e iPad. Plante, explore o vale e jogue no seu ritmo."
     },
     "challenge": {
       "en": "Make moving, switching tools and interacting with the world feel natural on a touchscreen.",
@@ -348,14 +348,19 @@
       "pt-br": "Fazer ações como caminhar, trocar de ferramenta e interagir com o cenário funcionarem bem numa tela sensível ao toque."
     },
     "whatsdone": {
-      "en": "We built the game in Godot, with farming, exploration and touch controls. After nearly three months of development, version 0.1.1 entered closed Alpha testing on Google Play.",
-      "it-it": "Abbiamo sviluppato il gioco in Godot, con coltivazione, esplorazione e comandi touch. Dopo quasi tre mesi di sviluppo, la versione 0.1.1 è entrata in test chiuso Alpha su Google Play.",
-      "pt-br": "Desenvolvemos o jogo no Godot, com plantio, exploração e controles por toque. Após quase três meses de desenvolvimento, a versão 0.1.1 entrou em teste fechado Alpha no Google Play."
+      "en": "We built the game in Godot, with farming, exploration and touch controls. The game has launched for iPhone and iPad on the App Store. The Android version 0.1.1 entered closed Alpha testing on Google Play.",
+      "it-it": "Abbiamo sviluppato il gioco in Godot, con coltivazione, esplorazione e comandi touch. Il gioco è stato pubblicato sull’App Store per iPhone e iPad. La versione Android 0.1.1 è entrata in fase di test Alpha chiuso su Google Play.",
+      "pt-br": "Desenvolvemos o jogo no Godot, com plantio, exploração e controles por toque. O jogo foi lançado na App Store para iPhone e iPad. A versão Android 0.1.1 entrou em teste fechado Alpha no Google Play."
     },
     "solution": {
-      "en": "The closed test gives selected players an early look and helps us improve the controls and the first few minutes of play before a public release.",
-      "it-it": "Il test chiuso consente ai giocatori selezionati di provare il gioco in anteprima e ci aiuta a migliorare i comandi e i primi minuti di gioco prima del lancio pubblico.",
-      "pt-br": "O teste fechado dá acesso antecipado a jogadores selecionados e ajuda a melhorar os controles e os primeiros minutos de jogo antes do lançamento público."
+      "en": "Players on iPhone and iPad can now discover the valley. Feedback from this release and the Android closed test will help us refine the controls and improve the first few minutes of play.",
+      "it-it": "I giocatori su iPhone e iPad possono ora scoprire la valle. I feedback di questo lancio e del test chiuso su Android ci aiuteranno a perfezionare i comandi e a migliorare i primi minuti di gioco.",
+      "pt-br": "Jogadores de iPhone e iPad já podem conhecer o vale. Os feedbacks do lançamento e do teste fechado no Android ajudarão a aprimorar os controles e os primeiros minutos de jogo."
+    },
+    "appStore": {
+      "en": "View on the App Store",
+      "it-it": "Scopri sull’App Store",
+      "pt-br": "Ver na App Store"
     }
   },
   "PortifolioManylingua": {
