@@ -321,14 +321,14 @@
       "pt-br": "Starbloom Valley"
     },
     "description": {
-      "en": "Cozy farming game available on the App Store",
-      "it-it": "Gioco di fattoria rilassante disponibile sull’App Store",
-      "pt-br": "Jogo de fazenda aconchegante disponível na App Store"
+      "en": "2D mobile game engineering · Godot 4 & GDScript",
+      "it-it": "Sviluppo di giochi mobile 2D · Godot 4 e GDScript",
+      "pt-br": "Engenharia de jogos mobile 2D · Godot 4 e GDScript"
     },
     "about": {
-      "en": "A pixel-art farming game built with Godot. Grow crops, explore the valley and play at your own pace. Available on the App Store for iPhone and iPad; Android is in closed Alpha testing on Google Play.",
-      "it-it": "Un gioco di fattoria in pixel art sviluppato con Godot. Coltiva, esplora la valle e gioca al tuo ritmo. Disponibile sull’App Store per iPhone e iPad; su Android è in fase di test Alpha chiuso su Google Play.",
-      "pt-br": "Jogo de fazenda em pixel art desenvolvido no Godot. Plante, explore o vale e jogue no seu ritmo. Disponível na App Store para iPhone e iPad; no Android, está em teste fechado Alpha no Google Play."
+      "en": "End-to-end development of an original farming RPG, from product design to App Store release. Modular gameplay systems, save-state management and touch-first UX. Available for iPhone and iPad; Android in closed Alpha testing.",
+      "it-it": "Sviluppo end-to-end di un RPG di fattoria originale, dalla progettazione al lancio sull’App Store. Sistemi di gioco modulari, gestione dei salvataggi e UX pensata per il touch. Disponibile per iPhone e iPad; Android in test Alpha chiuso.",
+      "pt-br": "Desenvolvimento end-to-end de um RPG de fazenda original, da concepção do produto ao lançamento na App Store. Sistemas modulares de gameplay, persistência de progresso e UX mobile. Disponível para iPhone e iPad; Android em teste fechado Alpha."
     }
   },
   "starbloomValley": {
@@ -338,24 +338,24 @@
       "pt-br": "Starbloom Valley"
     },
     "description": {
-      "en": "Starbloom Valley is an original Mariosa Tech pixel-art farming game, now available on the App Store for iPhone and iPad. Grow crops, explore the valley and play at your own pace.",
-      "it-it": "Starbloom Valley è un gioco di fattoria in pixel art originale di Mariosa Tech, ora disponibile sull’App Store per iPhone e iPad. Coltiva, esplora la valle e gioca al tuo ritmo.",
-      "pt-br": "Starbloom Valley é um jogo de fazenda em pixel art original da Mariosa Tech, agora disponível na App Store para iPhone e iPad. Plante, explore o vale e jogue no seu ritmo."
+      "en": "Starbloom Valley is an original Mariosa Tech product: a 2D pixel-art farming RPG designed around exploration, relationships, economy and progression at the player’s own pace. Built with Godot 4 and GDScript for mobile, it combines game design, software architecture and touch-first user experience.",
+      "it-it": "Starbloom Valley è un prodotto originale di Mariosa Tech: un RPG di fattoria 2D in pixel art basato su esplorazione, relazioni, economia e progressione al ritmo del giocatore. Realizzato per dispositivi mobili con Godot 4 e GDScript, unisce game design, architettura software ed esperienza utente pensata per il touch.",
+      "pt-br": "Starbloom Valley é um produto original da Mariosa Tech: um RPG de fazenda 2D em pixel art, pensado para integrar exploração, relacionamentos, economia e progressão no ritmo do jogador. Desenvolvido para dispositivos móveis com Godot 4 e GDScript, reúne game design, arquitetura de software e experiência de usuário voltada ao toque."
     },
     "challenge": {
-      "en": "Make moving, switching tools and interacting with the world feel natural on a touchscreen.",
-      "it-it": "Rendere naturali su uno schermo touch i movimenti, i cambi di attrezzo e le interazioni con l’ambiente.",
-      "pt-br": "Fazer ações como caminhar, trocar de ferramenta e interagir com o cenário funcionarem bem numa tela sensível ao toque."
+      "en": "Design interconnected systems without tightly coupling their rules: the seasonal calendar, crop growth, inventory, economy, villagers and events. Preserve progress across scene transitions, manage gameplay and interface states, and adapt controls to touchscreens without losing the precision of the pixel-art presentation.",
+      "it-it": "Progettare sistemi interconnessi senza accoppiare eccessivamente le loro regole: calendario stagionale, crescita delle colture, inventario, economia, abitanti ed eventi. Conservare i progressi durante le transizioni tra scene, gestire gli stati del gioco e dell’interfaccia e adattare i comandi al touch mantenendo la precisione della pixel art.",
+      "pt-br": "Projetar sistemas interdependentes sem acoplar suas regras: calendário sazonal, crescimento das plantações, inventário, economia, moradores e eventos. Preservar o progresso entre transições de cenas, gerenciar os estados de jogo e interface e adaptar os controles ao toque sem perder a precisão visual da pixel art."
     },
     "whatsdone": {
-      "en": "We built the game in Godot, with farming, exploration and touch controls. The game has launched for iPhone and iPad on the App Store. The Android version 0.1.1 entered closed Alpha testing on Google Play.",
-      "it-it": "Abbiamo sviluppato il gioco in Godot, con coltivazione, esplorazione e comandi touch. Il gioco è stato pubblicato sull’App Store per iPhone e iPad. La versione Android 0.1.1 è entrata in fase di test Alpha chiuso su Google Play.",
-      "pt-br": "Desenvolvemos o jogo no Godot, com plantio, exploração e controles por toque. O jogo foi lançado na App Store para iPhone e iPad. A versão Android 0.1.1 entrou em teste fechado Alpha no Google Play."
+      "en": "Implemented a modular architecture with Godot scenes, typed GDScript and reusable resources. Dedicated managers coordinate the session and calendar, with signals synchronizing gameplay and interface. Progress is stored in versioned JSON, independent of the scene tree; asynchronous scene loading improves transitions. Developed mobile HUD and touch controls, documented technical specifications and architectural decisions, and versioned the project with Git/GitHub. The multilingual game website and wiki were built with React, TypeScript and Vite.",
+      "it-it": "Implementato un sistema modulare con scene Godot, GDScript tipizzato e risorse riutilizzabili. Gestori dedicati coordinano sessione e calendario, mentre i segnali sincronizzano gameplay e interfaccia. I progressi sono salvati in JSON versionato, indipendente dall’albero delle scene; il caricamento asincrono migliora le transizioni. Sviluppati HUD e comandi touch, documentate specifiche tecniche e decisioni architetturali e gestito il codice con Git/GitHub. Il sito e la wiki multilingue sono stati realizzati con React, TypeScript e Vite.",
+      "pt-br": "Implementação de arquitetura modular com cenas do Godot, GDScript tipado e recursos reutilizáveis. Gerenciadores dedicados coordenam a sessão e o calendário, enquanto sinais sincronizam gameplay e interface. O progresso é persistido em JSON versionado, independente da árvore de cenas; o carregamento assíncrono melhora as transições. Desenvolvimento do HUD e controles mobile, documentação de especificações e decisões arquiteturais e versionamento com Git/GitHub. O site e a wiki multilíngues foram desenvolvidos com React, TypeScript e Vite."
     },
     "solution": {
-      "en": "Players on iPhone and iPad can now discover the valley. Feedback from this release and the Android closed test will help us refine the controls and improve the first few minutes of play.",
-      "it-it": "I giocatori su iPhone e iPad possono ora scoprire la valle. I feedback di questo lancio e del test chiuso su Android ci aiuteranno a perfezionare i comandi e a migliorare i primi minuti di gioco.",
-      "pt-br": "Jogadores de iPhone e iPad já podem conhecer o vale. Os feedbacks do lançamento e do teste fechado no Android ajudarão a aprimorar os controles e os primeiros minutos de jogo."
+      "en": "A complete mobile product taken from concept to engineering, interface design, testing and store delivery. The iPhone and iPad version is publicly available on the App Store, while Android version 0.1.1 entered closed Alpha testing on Google Play. The modular foundation supports ongoing improvements and new gameplay systems without requiring a rewrite of the core experience.",
+      "it-it": "Un prodotto mobile completo, dalla concezione all’ingegnerizzazione, progettazione dell’interfaccia, test e distribuzione. La versione per iPhone e iPad è disponibile pubblicamente sull’App Store, mentre la versione Android 0.1.1 è entrata in fase di test Alpha chiuso su Google Play. La base modulare favorisce miglioramenti continui e nuovi sistemi di gioco senza riscrivere l’esperienza principale.",
+      "pt-br": "Um produto mobile completo, da concepção à engenharia, design de interface, testes e distribuição nas lojas. A versão para iPhone e iPad está disponível publicamente na App Store, enquanto a versão Android 0.1.1 entrou em teste fechado Alpha no Google Play. A base modular permite evoluir funcionalidades e incorporar novos sistemas de gameplay sem reescrever a experiência central."
     },
     "appStore": {
       "en": "View on the App Store",
